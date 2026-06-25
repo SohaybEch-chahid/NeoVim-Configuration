@@ -15,6 +15,7 @@ return {
         "lua_ls",
         "ts_ls",
         "html",
+        "clangd", -- C/C++
       },
     },
   },
